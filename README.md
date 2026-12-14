@@ -36,6 +36,9 @@ dataset feeds Power BI dashboards for monthly monitoring.
    ```stata
    global root "D:/your/path/data_pipeline_analysis"
 
+## Figures
+1. Examples 1. This charts flags the outliers based on the gestational age to birthweight ratio 
+https://github.com/AurangzebShahid/ACS-IR-/blob/main/z1.%20fig%201.png
 
 ##Author
 Aurangzeb Shahid, Data Manager, PHC Global.
